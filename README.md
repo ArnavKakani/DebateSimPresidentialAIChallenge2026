@@ -10,7 +10,7 @@
 
 ## **[LIVE DEMO - debatesim.us](https://debatesim.us)**
 
-[![Presidential AI Challenge 2026](https://img.shields.io/badge/Presidential%20AI%20Challenge-2026-red?style=for-the-badge)](https://www.ai.gov/presidential-ai-challenge/)
+[![Presidential AI Challenge 2026](https://img.shields.io/badge/Presidential%20AI%20Challenge-2026-red?style=for-the-badge)](https://www.ai.gov/initiatives/presidential-challenge)
 
 </div>
 
